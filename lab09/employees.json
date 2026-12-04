@@ -1,0 +1,32 @@
+[
+    {
+        "id": "24BSSW062",
+        "name": "muhammad Muneeb",
+        "deaprtment": "SW",
+        "salary": "50000"
+    },
+    {
+        "id": "24BSSW086",
+        "name": "Jai kumar",
+        "deaprtment": "SW",
+        "salary": "60000"
+    },
+    {
+        "id": "24BSSW034",
+        "name": "Aashir Ali",
+        "deaprtment": "Fintect",
+        "salary": "100000"
+    },
+    {
+        "id": "24BSSW040",
+        "name": "Anas",
+        "deaprtment": "BBA",
+        "salary": "50000"
+    },
+    {
+        "id": "24BSSW076",
+        "name": "Taha",
+        "deaprtment": "Cs",
+        "salary": "50000"
+    }
+]
