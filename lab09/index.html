@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jqeury</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="heading"><h1>Interactive Student dashboard</h1></div>
+        <nav>
+            <h3>
+            <a href="#Home">Home</a>
+            <a href="#Dashboard">Dashboard</a>
+            </h3>
+        </nav>
+    </header>
+    <main>
+        <h2>Welcome Section</h2>
+        <div class="student-card">
+            <div  id="name"><h2>Welcome, </h2></div>
+            <div class="info">
+                <div id="ID"><h3>Student ID: </h3></div>
+                <div id="department"><h3>Department: </h3></div>
+            </div>
+            <div class="actions">
+                <button type="button" id="change-heading">Change Heading</button>
+                <button type="button" id="change-style">Style Panel</button>
+                <button type="button" id="toggleInfo">Toggle Info</button>
+            </div>
+
+        </div>
+        <h1>Task 2: Shopping Cart (Card 2)</h1>
+        <div class="cards">
+            <div class="card">
+                <div class="logo"><i class="fa-solid fa-book"></i></div>
+                <div class="title">Book</div>
+                <button type="button" class="addcart">Add to cart</button>
+                <div class="price">$15.00</div>
+            </div>
+            <div class="card">
+                <div class="logo"><i class="fa-solid fa-laptop"></i></div>
+                <div class="title">Laptop</div>
+                <button type="button" class="addcart">Add to cart</button>
+                <div class="price">$650.00</div>
+            </div>
+            <div class="card">
+                <div class="logo"><i class="fa-solid fa-bag-shopping"></i></div>
+                <div class="title">Shopping bag</div>
+                <button type="button" class="addcart">Add to cart</button>
+                <div class="price">$30.00</div>
+            </div>
+            <div class="card">
+                <div class="logo"><i class="fa-solid fa-bottle-water"></i></div>
+                <div class="title">Water Bottle</div>
+                <button type="button" class="addcart">Add to cart</button>
+                <div class="price">$10.00</div>
+            </div>
+        </div>
+    
+        <h2>Cart Summary</h2>
+        <div id="cart-summary">
+            <h1>Shopping Cart</h1>
+            <div id="items">Items: </div>
+            <div id="total">Total</div>
+            <button type="button" id="clear-cart">Clear Cart</button>
+        </div>
+    </main>
+    <footer>
+        <h1>Task 3: Employee Directory (AJAX)</h1>
+        <button type="button" id="load-employee">Load Employee</button>
+        <div id="employee-status"></div>
+        <table id="employee-table">
+            <thead>
+                <tr>
+                    <th>Employee ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Salary</th>
+                </tr>
+            </thead>
+            <tbody id="employee-tbody">
+
+            </tbody>
+        </table>
+
+    </footer>
+
+    <section>
+        <h1>Task 4: Highest-Paid Employee</h1>
+        <div id="highest-paid"></div>
+    </section>
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
