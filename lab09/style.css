@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #636665;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px;
+    /* border: 2px solid black; */
+    border: none;
+    padding: 20px;
+    background: #181818;
+    color: white;
+}
+header nav a{
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+header nav a:hover{
+    transform: scale(1.05);
+}
+.heading{
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+.heading:hover{
+    transform: scale(1.05);
+}
+main{
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    border: 2px solid black;
+    padding: 20px;
+    color: white;
+    gap: 20px;
+}
+.student-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #191919;
+    color: #9D9D9C;
+    padding: 10px;
+}
+.info{
+    display: flex;  
+    gap: 10px;
+}
+.actions{
+    display: flex;
+    gap: 10px;
+}
+.actions button{
+    border: none;
+}
+#change-heading{
+    padding: 20px;
+    background: #45AC59;
+    color: white;
+    border-radius: 15px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+#change-heading:hover{
+    transform: scale(1.04);
+}
+#change-style{
+    padding: 20px;
+    background: #01D776;
+    color: white;
+    border-radius: 15px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+#change-style:hover{
+    transform: scale(1.04);
+}
+#toggleInfo{
+    padding: 20px;
+    background: #FD5026;
+    color: white;
+    border-radius: 15px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+#toggleInfo:hover{
+    transform: scale(1.03);
+}
+
+
+/* cards for task 2
+*/
+.cards{
+    display: flex;
+    /* gap: 30px; */
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    padding: 30px;
+    gap: 15px;
+    background: #191919;
+    color: #8C8D8D;
+    font-weight: bolder;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+.card:hover{
+    transform: scale(1.04);
+}
+.card .logo i{
+    font-size: 40px;
+    color: #333;
+}
+.card button{
+    padding: 10px;
+    /* margin: 6px; */
+    font-size: 20px;
+    background: #00DA7C;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+.card button:hover{
+    transform: scale(1.06);
+    
+}
+
+/* Add to cart css */
+
+#cart-summary{
+    display: flex;
+    width: 400px;
+    gap: 20px;
+    flex-direction: column;
+    background: #191919;
+    color: #D1D2D2;
+    padding: 30px;
+    border: none;
+    border-radius: 10px;
+}
+#items{
+    font-size: 20px;
+}
+#total{
+    font-size: 20px;
+
+}
+#clear-cart{
+    padding: 10px;
+    background: #F24E4D;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+#clear-cart:hover{
+    transform: scale(1.04);
+}
+
+/* task 3 css */
+
+footer{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 30px;
+    /* border: 2px solid black; */
+    border: none;
+    padding: 20px;
+    background: #181818;
+    color: white;
+
+}
+table{
+    border: 1px solid white;
+    border-collapse: collapse;
+}
+thead{
+    background: #121212;
+    color: #B3AA9E;
+}
+thead tr th{
+    border: 1px solid white;
+    padding: 10px;
+}
+tbody{
+    background: #1A1A1A;
+    color: #B3AA9E;
+}
+tbody tr td { 
+    border: 1px solid white; 
+    padding: 10px;
+}
+footer button{
+    padding: 10px;
+    font-weight: bolder;
+    background: #01D87B;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    font-size: 20px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+footer button:hover{
+    transform: scale(1.02);
+}
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 30px;
+    border: none;
+    padding: 20px;
+    background: #181818;
+    color: white;
+}
