@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WBT LABTASK10 By Muhammad Muneeb</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <div class="logo">logo</div>
+            <h1 class="title">Employee Management System</h1>
+        </div>
+        <div class="user">
+            <h3 >Muhammad Muneeb</h3>
+            <h3 >24BSSW062</h3>
+        </div>
+        
+    </header>
+    <!-- <div class="line"></div> -->
+    <main>
+        <div class="cards">
+            <div class="card">
+                <div>Total Employee</div>
+                <h2 class="" id="totalEmp">0</h2>
+            </div>
+            <div class="card">
+                <div>Total Departments</div>
+                <h2 class="" id="totalDpt">0</h2>
+            </div>
+        </div>
+        <!-- cards -->
+        <div class="search">
+            <input type="text" id="search-emp" placeholder="Search Employee By Name or Department">
+            <select name="department" id="department">
+                <option value="All" >All Departments</option>
+                <option value="CS">CS</option>
+                <option value="SW">SW</option>
+                <option value="FT">FT</option>
+            </select>
+
+        </div>
+
+        <div id="status"></div>
+        <div class="" id="loading"></div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Salary</th>
+                </tr>
+            </thead>
+            <tbody id="tbody">
+
+            </tbody>
+        </table>
+    </main>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
