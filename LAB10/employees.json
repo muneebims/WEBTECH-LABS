@@ -1,0 +1,29 @@
+[
+    {
+        "id":"2",
+        "name":"Muhammad Sameer",
+        "department":"FT",
+        "salary": 4500
+    },
+    
+    {
+        "id":"4",
+        "name":"Sheikh",
+        "department":"SW",
+        "salary": 10000
+    },
+    
+    {
+        "id":"6",
+        "name":"Abdali",
+        "department":"CS",
+        "salary": 3300
+    },
+    
+    {
+        "id":"8",
+        "name":"Taha",
+        "department":"SW",
+        "salary": 5500
+    }   
+]
